@@ -1,0 +1,7 @@
+TEAM TASK LIST
+==============
+
+1. Prepare project documentation - Pending
+2. Design the task dashboard - Pending
+3. Add task categories - Pending
+4. Review completed work - Pending

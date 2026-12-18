@@ -1,0 +1,8 @@
+PROJECT INFORMATION
+====================
+
+Project Name: Team Task Manager
+Project Type: GitHub Collaboration Demo
+Purpose: Demonstrate how two developers work on one repository using branches and pull requests.
+
+Initial Status: Ready for collaboration

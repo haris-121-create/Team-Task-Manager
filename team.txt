@@ -1,0 +1,9 @@
+PROJECT TEAM
+=============
+
+Team Lead: Haris
+Collaborator: Abeer
+
+Responsibilities:
+- Haris: Project overview and task tracking
+- Abeer: Team information and task categories
